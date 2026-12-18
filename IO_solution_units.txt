@@ -1,0 +1,1 @@
+Solute concentrations are in mM unless specified otherwise. The three acsf fields refer to acsf# in IO_acsf_types.csv. The intra field refers to batch_no in IO_intras.csv. Blank entries are preserved, including the empty recipe for batch 14. Chemical application notes are day-level records and do not establish exposure in every sweep.

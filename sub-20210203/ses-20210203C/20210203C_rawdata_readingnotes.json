@@ -1,0 +1,1 @@
+{"nonrecordingtimeslices": {"gapFree_0000.abf": {"t_start": 48, "t_end": null, "segment_idx": null}}, "getdepolarizingevents_settings": {"min_depolspeed": 0.1, "min_depolamp": 2, "depol_to_peak_window": 5, "event_width_window": 40, "ahp_width_window": 150, "noisefilter_hpfreq": 3000, "oscfilter_lpfreq": 20, "ttleffect_window": null, "plot": "off"}}

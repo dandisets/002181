@@ -1,0 +1,1 @@
+{"nonrecordingchannels": {"gapFree_0000.abf": {"nonrecordingchannel": 1, "is_pairedrecording": true}, "gapFree_withBlockers_0001.abf": {"nonrecordingchannel": 1, "is_pairedrecording": true}}, "nonrecordingtimeslices": {"gapFree_withBlockers_0001.abf": {"t_start": null, "t_end": 222, "segment_idx": null}}, "chemicalsapplied_blocks": ["gapFree_withBlockers_0001.abf"]}

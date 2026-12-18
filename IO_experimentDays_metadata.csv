@@ -1,0 +1,73 @@
+date,animal_species,virusinjection_ID,genetics,sex,age_inmonths,slicing_target_structure,slicing_temp,slice_thickness,acsf_slicing,acsf_incubating,acsf_recording,intra,intra_dyeadded,specialchemicals_type,specialchemicals_notes,other_notes
+20160606,mouse,,C3H/PDX-cre,f,12,inferior_olive,hot,200,1,1,1,6,Alexa-594,,,
+20160712,mouse,,C3H/PDX-cre +/+,m,6,inferior_olive,hot,200,1,1,1,6,Alexa,,,
+20160713,mouse,,C3H/PDX-cre +/+,f,6,inferior_olive,hot,200,1,1,1,6,Alexa,,,
+20160720,mouse,,C3H/PDX-cre +/+,f,12,inferior_olive,hot,200,1,1,1,6,Alexa,,,
+20160721,mouse,,WT,m,10,inferior_olive,hot,200,1,1,1,6,Alexa,,,
+20160725,mouse,,C3H/PDX-cre +/+,f,10,inferior_olive,hot,200,1,1,1,6,Alexa,,,
+20160726,mouse,,WT,m,10,inferior_olive,hot,200,1,1,1,6,Alexa,,,
+20160727,mouse,,C3H/PDX-cre +/-,m,3,inferior_olive,hot,200,1,1,1,,,,,
+20160728,mouse,,C3H/PDX-cre +/+,m,6,inferior_olive,hot,200,1,1,1,,,,,
+20160731,mouse,,C3H/PDX-cre +/-,m,3,inferior_olive,hot,200,1,1,1,8,Alexa,,,
+20160801,mouse,,C3H/PDX-cre +/-,m,3,inferior_olive,hot,200,1,1,1,8,Alexa,,,
+20160802,mouse,,GAD2-cre +/+,m,7,inferior_olive,hot,200,1,1,1,8,Alexa,,,
+20160804,mouse,,GAD2-cre +/+,m,4.5,inferior_olive,hot,200,1,1,1,,,,,
+20160829,mouse,,GAD2-cre +/-,m,4,inferior_olive,hot,200,1,1,1,8,Alexa,,,
+20160830,mouse,,GAD2-cre +/-,m,4,inferior_olive,hot,200,1,1,1,8,Alexa,,,
+20190325,mouse,,C3H/PDX-cre,m,4.5,inferior_olive,hot,200,1,1,1,11,Alexa 488 & 594,,,Alexa dye concentrations: 25 - 30 uM
+20190331,mouse,,C3H/PDX-cre,m,4,inferior_olive,hot,200,1,1,1,11,Alexa 488 & 594,,,Alexa dye concentrations: ~25 uM
+20190409,mouse,,GAD2-cre +/+,f,11,inferior_olive,hot,200,1,1,1,11,Alexa 594,,,Alexa dye concentration: ~25 uM
+20190513,mouse,,C3H/PDX-cre,m,6,inferior_olive,hot,200,1,1,1,Vitaly's with biotin,,,,
+20190527,mouse,,Thy1,f,6,inferior_olive,hot,200,1,1,1,11,,,,
+20190529,mouse,,Thy1,f,6,inferior_olive,hot,200,1,1,1,11,Alexa 594,,,Alexa dye concentration: ~45uM
+20190722,mouse,,C3H/PDX-cre,f,3,inferior_olive,hot,200,2,2,2,,,DNQX + AP5,Hanoch-made ACSF+synaptic blockers,
+20190729,mouse,,WT,m,4,inferior_olive,hot,200,1,1,"1, 2",11,Alexa 488-cadaverine,DNQX + AP5,Hanoch-made ACSF+synaptic blockers (from the day before),
+20190804,mouse,,C3H/PDX-cre,m,2,inferior_olive,hot,200,1,1,1,11,Alexa 488-cadaverine,DNQX + AP5,~4mg AP5 and ~3mg DNQX in 200mL ACSF,
+20190805,mouse,,C3H/PDX-cre,m,2,inferior_olive,hot,200,1,1,1,11,Alexa 488-cadaverine,DNQX + AP5,"~4mg AP5 and ~3mg DNQX in 200mL ACSF (from 20190804, kept frozen)",Alexa dye concentration: ~35uM
+20190806,mouse,,C3H/PDX-cre,m,2,inferior_olive,hot,200,1,1,1,11,Alexa 488-cadaverine,DNQX + AP5,"~4mg AP5 and ~3mg DNQX in 200mL ACSF (from 20190804, kept frozen)",
+20190812,mouse,,C3H/PDX-cre,m,2,inferior_olive,hot,200,1,1,1,12,Alexa 488-cadaverine,DNQX + AP5,"~4mg AP5 and ~3mg DNQX in 200mL ACSF (from 20190804, kept frozen)",Alexa dye concentration: ~35uM
+20190813,mouse,,C3H/PDX-cre,m,2,inferior_olive,hot,200,1,1,1,12,Alexa 488-cadaverine,DNQX + AP5,"~4mg AP5 and ~3mg DNQX in 200mL ACSF (from 20190804, kept frozen)",Alexa dye concentration: ~35uM
+20190815,mouse,,C57bl6/WT,f,4,inferior_olive,hot,200,1,1,1,12,Alexa 488-cadaverine,DNQX + AP5,2.7mg DNQX and 3mg AP5 in 200 mL ACSF,Alexa dye concentration: ~35uM
+20191105,mouse,,C3H/PDX-cre +,m,5,inferior_olive,hot,200,1,1,1,12,Alexa 488-cadaverine,DNQX + AP5,"2.7mg DNQX and 3mg AP5 in 200 mL ACSF (from 20190815, kept frozen)",Alexa dye concentration: ~35uM
+20191119,mouse,,C3H/PDX-cre +,m,5.5,inferior_olive,hot,300,2,2,2,12,Alexa,DNQX + AP5,yes,
+20191120,mouse,,C3H/PDX-cre +,f,8,inferior_olive,hot,300,2,2,2,12,Alexa,DNQX + AP5,2.6mg AP5 and 3.0mg DNQX in 200mL ACSF (prepared fresh),
+20191124,mouse,,C3H/PDX-cre +,f,8,inferior_olive,hot,200,2,2,2,12,Alexa 488-cadaverine,,Alexa dye concentration: 25uM.,
+20200805,mouse,,RBP,f,17,inferior_olive,hot,200,1.3,1.3,1.3,12,biocytin,,,
+20200818,mouse,,RBP,f,17,inferior_olive,hot,200,1.4,1,1,12,biocytin,,,
+20200819,mouse,,RBP,f,15,inferior_olive,hot,200,1.4,1,1,12,biocytin,,,each slice is falling in half; it's like there are no connections down the middle at all
+20201124,mouse,,RBP4-cre/Ai32,,,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-594 (~25uM),,,
+20201125,mouse,,RBP4-cre/Ai32,,,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-594 (~25uM),,,
+20201221,mouse,HUM039,WT,m,6,inferior_olive,hot,200,1.4,1,1,12,,,,written notes from that day wrongly say that HUM037 was sliced
+20201228,mouse,,WT,f,,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-594 (~25uM),,,also one 1000um-thick slice (with something patched in it) for Nadav to clear and image in the lightsheet microscope
+20210110,mouse,HUM046,WT,f,5,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-350 (~25uM),,,
+20210113,mouse,HUM045,WT,f,5,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-594,,,
+20210203,mouse,HUM043,WT,m,8,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-594 (25uM),,,"not great surgery, had to re-glue the brain and temperature control wasn't great; olive wasn't exactly where it usually is, and 2/5 slices didn't actually have olive in them; all slices were taken for ankG staining with 1 control and 1 testing extra H2O2 as blocker"
+20210407,mouse,HUM052,PDX-cre,m,,inferior_olive,hot,200,1.4,1,1,12,biocytin,,,pipettes were bad that day and I ended up working on fixing the puller instead; Vitaly did record some neurons in the end (not all had light response despite being in innervated areas)
+20210411,mouse,HUM050,PDX-cre,m,,inferior_olive,hot,200,1.4,1,1,12,biocytin,,,"thermometer was misbehaving, temperature during slicing may have been very variable"
+20210413,mouse,HUM051,PDX-cre,m,,inferior_olive,hot,200,1.4,1,1,12,biocytin,,,
+20210426,mouse,HUM055,PDX-cre,m,,inferior_olive,hot,200,1.4,1,1,12,biocytin,,,
+20210428,mouse,HUM054,PDX-cre,m,,inferior_olive,hot,200,1.4,1,1,12,biocytin,,,"looks like the blade may be a bit dull, slices are coming off somewhat uneven"
+20211220,mouse,,RBP-cre/Ai32,m,10,inferior_olive,hot,200,1.4,1,1,12,,,,
+20211226,mouse,HUM080,WT,m,4,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-488-cadaverine,QX-314,~10mM (25uL stock in ~500uL intra),Alexa concentration ~30uM (4uL stock in ~600uL intra)
+20211227,mouse,,WT,f,6,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-488-cadaverine,QX-314,,Alexa concentration ~25uM (3uL stock in ~600uL intra)
+20211229,mouse,HUM079,WT,m,4,inferior_olive,hot,200,1.4,1,1,12,,,,"general note: IO looking weird, with just 3 slices with IO in them; slices that should still have a decent chunk of MAO in them have barely any IO at all."
+20220106,mouse,HUM083,WT,f,3,inferior_olive,hot,200,1.4,1,1,12,biocytin & Alexa-488-cadaverine,,,
+20220110,mouse,HUM088,WT,m,3.5,inferior_olive,hot,200,1.4,1,1,12,,,,
+20220112,mouse,HUM086,WT,m,3.5,inferior_olive,hot,200,1.4,1,1,12,,,,
+20220113,mouse,HUM087,WT,m,3.5,inferior_olive,hot,200,1.4,1,1,12,,,,
+20220116,mouse,HUM077,WT,m,4.5,inferior_olive,hot,200,1.4,1,1,12,,,,
+20220117,mouse,HUM081,WT,m,4.5,inferior_olive,hot,200,1.4,1,1,12,,,,
+20220322,mouse ,,PDX-cre/Ai32,m,12,inferior_olive,hot ,200,1.4,1,1,10,biocytin & Alexa-594 ,,,genetics not expressing & target was IO and coronal 
+20220413,mouse,,PV-cre+ ,m,7,inferior_olive,hot,200,1.4,1,1,14,biocytin & Alexa-594 (4ul in ~550ul intra) ,,,"target: IO , coronal  & genetic background: PV-cre+ (hom. By offspring being all cre+ , too) "
+20220419,mouse ,,PDX-cre/Ai32,m ,13,inferior_olive,hot,200,1.4,1,1,14,biocytin & Alexa-594 (4ul stock in ~0.8 ul intra) ,,,
+20220427,mouse,,RBP-cre/Ai32,f,15,inferior_olive,hot,200,1.4,1,1,14,biocytin & Alexa-594 (4ul stock in ~750ul intra),TTX,2uM final concentration (20uL TTX stock of 5mM in 50mL ACSF),
+20220524,mouse,,PV-cre+ ,f,2.5,inferior_olive,hot,200,1.4,1,1,14,biocytin & Alexa-488-cadaverine (4ul stock in ~650uL intra),QX-314,~0.3mM final concentration (1uL QX stock of 200mM in ~0.6mL intra),
+20220525,mouse,,WT,f,7.5,inferior_olive,hot,200,1.4,1,1,14,intra1: Alexa-488-cadaverine (from 20220524); intra2: Alexa-594 (4uL stock in ~700uL intra),QX-314 (intra1),~0.3mM final concentration (1uL QX stock of 200mM in ~0.6mL intra),
+20220531,mouse,,PV-cre+ ,f,3,inferior_olive,hot,200,1.4,1,1,14,intra1: Alexa-594 (from 20220525); intra2: Alexa-488-cadaverine (4uL stock in ~650uL intra),QX-314 (intra2),~0.29mM final concentration (1uL QX stock of 200mM in ~0.65mL intra),
+20220616,mouse,,WT/PDX-cre,m,6.5,inferior_olive,hot,200,1.4,1,1,14,Alexa-594 (4uL stock in ~750uL intra),TTX,1uM final concentration (10uL TTX stock of 5mM in 50mL ACSF),
+20220619,mouse,,WT/PDX-cre,m,6.5,inferior_olive,hot,200,1.4,1,1,14,biocytin & Alexa-488-cadaverine (4ul stock in ~700uL intra),,,unsure about slice1 thickness (came off after re-gluing brain)
+20220726,mouse,,C3H/WT,f,9,inferior_olive,hot,200,1.4,1,1,14,Alexa-488-cadaverine (4uL stock in ~500uL intra),,,
+20220801,mouse,,C3H/WT,f,9,inferior_olive,hot,200,1.4,1,1,14,intra1: Alexa-594 (4uL stock of 5mM in ~700uL intra); intra2: Alexa-488-cadaverine (4uL stock in ~500uL intra),QX-314 (intra2),~0.4mM final concentration (1uL QX stock of 200mM in ~500uL intra),
+20220802,mouse,,PV-cre+ ,f,5,inferior_olive,hot,200,1.4,1,1,14,,,,electrical stimulation applied
+20221227,mouse,,PDX-cre+/- (untested),m,6,inferior_olive,hot,200,1.4,1,1,14,intra1: Alexa-594 (from 20221225); intra2: Alexa-488 (4uL stock in ~550uL intra),QX-314 (intra2); 3uL stock of 200mM for a final concentration of ~1mM,,
+20221229,mouse,,PDX-cre+/- (untested),m,6,inferior_olive,hot,200,1.4,1,1,14,intra1: Alexa-488; intra2: Alexa-594 (4uL stock in ~550uL intra),QX-314 (intra2); 3uL stock of 200mM for a final concentration of ~1mM,,
