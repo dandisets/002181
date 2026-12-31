@@ -1,16 +1,21 @@
 date,name,recordingbath_temp,anatomical_location,location_subdivision_details,patchLoc_picture,sliceToSlide_ID,slice_fixation,patchedNeuron_staining_applied,fixedslice_stainingapplied_protocol,fixedslice_stainingapplied_date,fixedslice_mounting_date,fixedslice_mounting_medium,morphology_raw_zStack,rawmorphology_notes,morphology_reconstruction,elphysrecording_notes,total_t_recorded_in_s
+20160606,20160606A,RT,,,,,,,,,,,,,160606A_scaled,,
 20160606,20160606B,RT,,,,,,,,,,,,,160606B_scaled,,
 20160606,20160606C,RT,,,,,,,,,,,,,160606C_scaled,,
 20160606,20160606D,RT,,,,,,,,,,,,,,,
 20160712,20160712A,RT,,,,,,,,,,,,,160712A_scaled,,
 20160712,20160712B,RT,,,,,,,,,,,,,160712B_scaled,"has multiple (large) amplitude groups of fastevents, and 4 spont.APs (none evoked)",2117.98849
+20160712,20160712C,RT,,,,,,,,,,,,,,,
 20160712,20160712D,RT,,,,,,,,,,,,,,,
 20160713,20160713A,RT,,,,,,,,,,,,,,,
 20160713,20160713B,RT,,,,,,,,,,,,,160713B_scaled,,
 20160713,20160713C,RT,,,,,,,,,,,,,,,
 20160713,20160713D,RT,,,,,,,,,,,,,160713D_scaled,,
+20160720,20160720A,RT,,,,,,,,,,,,,160720A_scaled,,
+20160720,20160720B,RT,,,,,,,,,,,,,,,
 20160720,20160720C,RT,,,,,,,,,,,,,,,
 20160720,20160720D,RT,,,,,,,,,,,,,160720D_scaled,,
+20160720,20160720E,RT,,,,,,,,,,,,,160720E_scaled,,
 20160720,20160720F,RT,,,,,,,,,,,,,,,
 20160721,20160721A,RT,,,,,,,,,,,,,,,
 20160721,20160721B,RT,,,,,,,,,,,,,160721B_scaled,,
@@ -19,6 +24,7 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20160721,20160721E,RT,,,,,,,,,,,,,,,
 20160721,20160721F,RT,,,,,,,,,,,,,160721F_scaled,,
 20160721,20160721G,RT,,,,,,,,,,,,,,,
+20160721,20160721H,RT,,,,,,,,,,,,,160721H_scaled,,
 20160721,20160721I,RT,,,,,,,,,,,,,,,
 20160725,20160725A,RT,,,,,,,,,,,,,160725A_scaled,,
 20160725,20160725B,RT,,,,,,,,,,,,,,,
@@ -70,6 +76,8 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20190319,20190319A2,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_1.1,1%PFA for 1hr at RT,Alexa-488,,,,,,,,"spont.break-in from >1G seal, but went back to being sealed after ~20 min. and turned up dead upon trying to break it again",
 20190319,20190319B1,PT,inferior_olive,,,,,Alexa-488,,,,,,,,,
 20190319,20190319B2,PT,inferior_olive,,,,,Alexa-594,,,,,,,,"spiking spontaneously, also with 'unfinished' spikes (large triangular shapes in the voltage trace); something weird seems to be going on, possibly seal is bad.",
+20190319,20190319C1,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_1.2,4%PFA for 1/2hr at RT,Alexa-594,,,,,,looked like it got pulled out of the slice with the pipette when recordings were finished (though its dendrites might have stayed),,"C1 and C2 are not even 50um apart and oscillating with the same phase and frequency (though C2 is neater about it), yet no CC is to be seen. C1 starting to die ~20 min. into recordings, then recovering again and dying again later",
+20190319,20190319C2,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_1.2,4%PFA for 1/2hr at RT,Alexa-488,,,,,,,,"while C2 just oscillates, C1 is spikeleting and spiking spontaneously all the time; both are moving back and forth between sinusoid (most of the time) and beating oscillations.",
 20190319,20190319D1,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_1.3,,Alexa-594,,,,,,,,,
 20190319,20190319D2,PT,inferior_olive,IOO_IODMCC-u / AOC_ACO,,IO_A-P_1.3,,Alexa-488,,,,,,,,spont.break-in from >G seal; was resting rather high at first but then took itself down to ~-58mV,
 20190325,20190325A1,PT,inferior_olive,,,,4%PFA for 1/2hr,,,,,,,,,,
@@ -86,22 +94,28 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20190331,20190331C2,PT,inferior_olive,,,IO_A-P_3.2,,Alexa-488,,,,,,,,"spont. break-in, pretty dead cell",
 20190331,20190331D1,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_3.3,,Alexa-594,,,,,,,,,
 20190331,20190331D2,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_3.3,,Alexa-488,,,,,,,,"seemed to have broken in spontaneously, but may also very well be just a cell-attached recording ",
+20190401,20190401A1,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_3.4,4%PFA for 1/2hr at RT,Alexa-594,,,,,20190401_slice1_A1.oir,"not a very nice picture; somewhat fuzzy and not very thick, will be hard to reconstruct",,"recorded for ~1hr, though cell seemed to be dying for a while in the middle; had LOTS of spont.activity of all kinds",
 20190401,20190401B1,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_3.4,4%PFA for 1/2hr at RT,Alexa-594,,,,,20190401_slice1_B1.oir,"not a very good picture; don't think a much better one can be taken though, dendrites look very thin and blebby",,,
 20190401,20190401B2,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_3.4,4%PFA for 1/2hr at RT,Alexa-488,,,,,,,,bad patch; tried re-breaking it but no good,
 20190401,20190401C1,PT,inferior_olive,IOM-u / POC_PVO-u,,IO_A-P_3.5,4%PFA for 1/2hr at RT,Alexa-594,,,,,,,,never seems to have gotten patched,
 20190401,20190401C2,PT,inferior_olive,IOM-u / POC_PVO-u,,IO_A-P_3.5,4%PFA for 1/2hr at RT,Alexa-488,,,,,,,,dead by 10min. into recording,
 20190401,20190401D1,PT,inferior_olive,IOO_IOVLO-u / POC_PDO-u,,IO_A-P_3.5,4%PFA for 1/2hr at RT,Alexa-594,,,,,,,,not so good to begin with and died pretty soon after being patched,
 20190401,20190401D2,PT,inferior_olive,IOO_IOVLO-u / POC_PDO-u,,IO_A-P_3.5,4%PFA for 1/2hr at RT,Alexa-488,,,,,,,,not so good to begin with and died pretty soon after being patched,
+20190402,20190402A1,PT,inferior_olive,IOM-u / AOC_AMO-u,,IO_A-P_3.6,1%PFA for 1hr at RT,Alexa-594,,,,,20190402_slice1_A1A2.oir,not a very nice picture; bad background and things that look like artefacts in the slice,,cells look like they may have gotten (partially) pulled out with the recording pipette,
 20190402,20190402B1,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_3.7,4%PFA for 1/2hr at RT,Alexa-594,,,,,,,,"not a really good cell, and ongoing activity says the whole area is pretty dead",
 20190402,20190402B2,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_3.7,4%PFA for 1/2hr at RT,Alexa-488,,,,,,,,"not a really good cell, and ongoing activity says the whole area is pretty dead",
 20190402,20190402C1,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_3.7,4%PFA for 1/2hr at RT,Alexa-594,,,,,,,,looks like there's not much activity going on except the cells dying,
 20190402,20190402C2,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_3.7,4%PFA for 1/2hr at RT,Alexa-488,,,,,,,,looks like there's not much activity going on except the cells dying,
+20190408,20190408A1,PT,inferior_olive,IOPR / AOC_ACO,,,,,,,,,,,,,
+20190408,20190408B1,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_4.1,,Alexa-594,,,,,,,,,
 20190408,20190408C1,PT,,,,,,,,,,,,,,break-in from <1G seal; either VERY low Rin or just bad patch,
 20190408,20190408C2,PT,,,,,,,,,,,,,,never really a patch,
 20190409,20190409A1,PT,inferior_olive,IOD-u / AOC_ACO-u,,IO_A-P_4.2,1%PFA for 1hr at RT,Alexa-594,,,,,,,,"proper patch, but never a good cell",
 20190409,20190409A2,PT,inferior_olive,IOPR-u / AOC_ACO-u,,IO_A-P_4.2,1%PFA for 1hr at RT,Alexa-594,,,,,,,,pretty dead from the start,
 20190409,20190409B1,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_4.3,,Alexa-594,,,,,,,,"died about 15min into recordings; follows the osc.pattern of B2 but is always quite far behind, until it finds its own rhythm which is totally different from B2s",
 20190409,20190409B2,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_4.3,,Alexa-594,,,,,,,,"recorded for >1hr; has large-amp, super wacky oscillations; seems to have very low Rin and can't seem to evoke (Na)spikes ",
+20190410,20190410A1,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_4.4,,Alexa-594,,,,,,,,never a good patch; seemed OK anyhow though for about a minute and then died.,
+20190410,20190410A2,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_4.4,,Alexa-594,,,,,,,,recorded for >1hr; nice and steady cell doing everything that IO neurons are supposed to do (though from time to time it seems that the Na-component from APs is missing),
 20190410,20190410B1,PT,,,,,,,,,,,,,,,
 20190410,20190410B2,PT,,,,,,,,,,,,,,spont.break-in from >G seal,
 20190513,20190513C,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_5A.3,,streptavidin-GFP,,,,,20190513_slice3_take2.oir,very nicely stained and imaged neuron: lots of visible dendrites (including spines) and clearly visible dye-coupled partners in a thick z-stack.,,"recorded for >1hr; it's very easy to make the cell spike, or even to make it spike with a frequency",
@@ -110,6 +124,7 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20190527,20190527C,PT,inferior_olive,,,,,,,,,,,,,"not a proper break-in and not a healthy cell, but does seem to have fast-events.",507.4448
 20190529,20190529A1,PT,inferior_olive,IOPR-u / AOC_ACO,,IO_A-P_5.2,4%PFA for ~1hr at RT,Alexa-594,,,,,,,,not actually a good patch,800.9056
 20190529,20190529A2,PT,inferior_olive,IOO_DMCC-u / AOC_ACO,,IO_A-P_5.2,4%PFA for ~1hr at RT,Alexa-594,,,,,,,,,561.0
+20190529,20190529B,PT,inferior_olive,IOM-u / AOC_AMO-u,,IO_A-P_5.2,4%PFA for ~1hr at RT,Alexa-594,,,,,NV_SLIDE05slice2_2019_05_28B_40x_18x_GFP_alexa594_stack.czi,,,awesome recording with many light/hyperpolarization conditions,1822.2336
 20190529,20190529C,PT,inferior_olive,IOO_IOVLO-u / POC_PVO-u,,IO_A-P_5.3,4%PFA for 45min. at RT,Alexa-594,,,,,NV_SLIDE05slice3_2019_05_29C_40x_2x_GFP_alexa594_stack.czi,,,"lots of activity early on, then cell took itself down from -40 to -50 and spontaneous spikelets disappeared; cell started dying about 10 min into recordings.",781.3607999999999
 20190529,20190529D,PT,inferior_olive,IOM-u / POC_PDO-u,,IO_A-P_5.4,4%PFA for 45min. at RT,Alexa-594,,,,,,,,looks like it's being barraged with synaptic inputs all the time; light seems to evoke miniature spikes more than fast-events,2770.5984
 20190529,20190529E,PT,inferior_olive,IOPR / AOC_ACO,,,,,,,,,,,,"cell is behaving very noisily, looks like it's having a stroke from Ca from time to time; stopped responding to light altogether (light_0006).",1581.7104
@@ -121,16 +136,25 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20190729,20190729A,PT,inferior_olive,IOM / POC_PVO,,IO_A-P_6.1,1%PFA for 1/2hr at RT,Alexa-488-cadaverine,,,,,,,,"spont.break-in from 1G seal (not recorded); gapFree_0003 started at time of switching to blocker solution; blocker application wasn't the smoothest, with bath level changes and movement; NOTE blocker solution has higher KCl than acsf without blocker",
 20190729,20190729B1,PT,,,,,,,,,,,,,,,
 20190729,20190729B2,PT,,,,,,,,,,,,,,,
+20190804,20190804A,PT,inferior_olive,IOM-u / POC_PVO-u,,IO_A-P_7.1,1%PFA for 1hr at RT,Alexa-488-cadaverine,,,,,,,,has fast-events with and without AHPs; GapFree_0002 started at the time of solution switch; oscillating as of 5 min. after blocker solution application; 3 labeled somata seen after recordings terminated,
 20190804,20190804B,PT,inferior_olive,IOO_IODMCC-u / AOC_ACO,,,,,,,,,,,,gapFree_0001 started at the time of solution switch; cell starts oscillating some time 10-15 minutes after synaptic blockers applied; seen: rebound spikes with shoulders (in IV pulses); IV and ShortPulse protocols taken with blockers in bath. ,
 20190804,20190804C,PT,inferior_olive,IOM / POC_PVO-u,,IO_A-P_7.2,1%PFA overnight at 4degrees,Alexa-488-cadaverine,,,,,,,,,
+20190805,20190805A1,PT,inferior_olive,IOD-u / AOC_ACO-u,,IO_A-P_7.3,1%PFA for 1hr at RT,Alexa-488-cadaverine,,,,,,,,lost while A2 was getting patched; was going spikelets and fast-events and oscs all the time,
+20190805,20190805A2,PT,inferior_olive,IOD-u / AOC_ACO-u,,IO_A-P_7.3,1%PFA for 1hr at RT,Alexa-488-cadaverine,,,,,,,,switched to solution with synaptic blockers at time of GapFree_0003 start; saw big-amplitude thing (not riding an osc peak) about 10 minutes after solution switch,
 20190805,20190805B1,PT,,,,IO_A-P_7.4,1%PFA for 1hr at RT,Alexa-488-cadaverine,,,,,,,,seen: fast-event at about 4.5min after switching to blocker solution,
 20190805,20190805B2,PT,,,,IO_A-P_7.4,1%PFA for 1hr at RT,Alexa-488-cadaverine,,,,,,,,"looked rather straight, and seemed to have dye-coupled partners far away",
 20190805,20190805D,PT,,,,,,,,,,,,,,,
+20190806,20190806A,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_7.5,1%PFA for 1hr at RT,Alexa-488-cadaverine,,,,,,,,seen: a fast-event of ~10mV 20 min. after application of synaptic blockers,
+20190806,20190806B1,PT,,,,,,,,,,,,,,went bad within minutes,
+20190806,20190806B2,PT,,,,,,,,,,,,,,went bad within minutes,
 20190806,20190806C,PT,,,,,,,,,,,,,,,
 20190806,20190806D,PT,inferior_olive,,,,,,,,,,,,,,
+20190812,20190812A,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_8.1,1%PFA for 1hr at RT,streptavidin-GFP,,,,,NV_SLIDE08slice1_2019_08_12A_40x_stack.czi,three clearly labeled neurons in the picture but only one of them can be the one that got patched…,,"hour-long recording of an olive neuron doing all the things (oscillations, fast-events etc), with oscs and event frequency changing after synaptic blocker application",
 20190812,20190812B,PT,inferior_olive,IOPR-u / AOC_ACO-u,,IO_A-P_8.2,1%PFA overnight at 4degrees,streptavidin-GFP,,,,,,,,"not-so-great cell in a not-so-great slice, but holding steadily enough to apply synaptic blockers",
 20190812,20190812C,PT,,,,,,,,,,,,,,,
+20190813,20190813A,PT,,,,IO_A-P_8.3,1%PFA overnight at 4degrees,streptavidin-GFP,,,,,,,,"two different cell's recordings ended up in the same folder; second one patched turned out not to be in the olive at all (seems to have fast-events, and had long, straight, blebby dendrites visible in GFP after recordings).",
 20190813,20190813C,PT,,,,IO_A-P_8.5,1%PFA overnight at 4degrees,streptavidin-GFP,,,,,,,,,
+20190814,20190814A,PT,inferior_olive,IOM / POC_PVO-u,,IO_A-P_8.6,,streptavidin-GFP,,,,,NV_SLIDE08slice6_2019_08_14A_40x_06x_stack.czi; 20190814_s1_0001.oir,re-take in 40x is the nice stack,,"from the start, cell's activity looks like it wants to oscillate yet throughout recordings it can't seem to find a steady beat; has epochs of oscillations lasting just a few seconds coming and going",
 20190815,20190815B,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_8.7,1%PFA for ~45min. at RT,streptavidin-GFP,,,,,,,,,
 20190815,20190815C,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_8.8,1%PFA for ~45min. at RT,streptavidin-GFP,,,,,,,,"seems to have fast-events, but no spikes - ?",
 20190815,20190815D1,PT,inferior_olive,IOO_IODMCC-u / AOC_AMO-u,,IO_A-P_8.8,,streptavidin-GFP,,,,,,,,labeled cell looked very straight in the microscope just after pulling pipette out,
@@ -144,14 +168,21 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20191119,20191119A,PT,inferior_olive,,,,,,,,,,,,,held on nicely enough throughout recordings; after blocker application Vrest fell by ~5mV so no hyperpolarizing DC was necessary,
 20191119,20191119B,PT,inferior_olive,,,,,,,,,,,,,"instead of GapFree, SpikePulse protocol was started at the time of blocker application",
 20191119,20191119C,PT,,,,,,,,,,,,,,"not a proper patch, broke in while seal was forming; baselineV steadily fell from -40 to -60mV, then cell started to do some REALLY weird oscillating",
+20191120,20191120A,PT,inferior_olive,,,,,,,,,,,,,SpikePulse_withBlockers started at time of solution switch (allow time for drugs to actually reach bath). ,
 20191120,20191120B1,PT,inferior_olive,IOM-u / AOC_AMO-u,,IO_A-P_10.1,4%PFA for 1hr at RT,streptavidin-Cy5,,,,,,,,"at terminating recordings, labeling is faint with mostly just soma visible; may have (mostly) gotten pulled out with the patch pipette",
 20191120,20191120B2,PT,inferior_olive,IOM-u / AOC_AMO-u,,IO_A-P_10.1,4%PFA for 1hr at RT,streptavidin-Cy5,,,,,"20191120_cellB2.czi, 20191120_cellB2_20x.czi",,,"solution switched during SpikePulse (w/o blockers), so blocker effects are expected to be immediately visible in spikePulse_withBlockers.",
 20191120,20191120C1,PT,,,,,,,,,,,,,,,
 20191120,20191120C2,PT,,,,,,,,,,,,,,,
 20191120,20191120D,PT,,,,,,,,,,,,,,,
+20191124,20191124B,PT,inferior_olive,,,,,,,,,,,,,,
 20191124,20191124C,PT,,,,,,,,,,,,,,,
+20200102,20200102A,PT,inferior_olive,IOD-u / AOC_ACO-u,,IO_A-P_10.2,,streptavidin-Cy5,,,,,,,,"by the spont. ongoing activity not the healthiest cell, but spiking and spikeletting etc. nonetheless. Light intensity is at 50% of max. thoughout; light_0008 doesn't actually have light on",
 20200102,20200102B,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_10.3,,streptavidin-Cy5,,,,,,,,repetitions of light files have changes both to light intensity and illumination spot size; refer to notes pictures for details,
+20200106,20200106B,PT,inferior_olive,,,IO_A-P_10.4,,streptavidin-Cy5,,,,,,,,"Bunch of patch attempts on the left side, only one on the right (that's the recorded cell - only starting GapFree_0002 [the first two are other attempts]). Looks like cell body of recorded cell got pulled out.",
+20200106,20200106C,PT,,,,,,,,,,,,,,bad recording from the start,
 20200106,20200106D,PT,inferior_olive,IOM-u / POC_PDO-u,,IO_A-P_10.5,,streptavidin-Cy5,,,,,20200106_cellD.czi; NV_SLIDE10slice5_20200106D_40x_15x_stack.czi,"saw dendrites running out of the picture in 40x; re-take shows barely visible dendrites though; looks like axon may be the one thinner protrusion coming from the soma (though whatever is visible of dendrites is rather straight, so it's not very clear)",,"spikes were huge initially, but seemed to lose their Na-component soon into recording",
+20200302,20200302A,RT,,,,IO_A-P_11.1,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,bath level/pipette offset problems,
+20200302,20200302B,RT,,,,IO_A-P_11.2,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,bath level/pipette offset problems,
 20200306,20200306A,PT,,,,,,,,,,,,,,spont.break-in from very much not G seal; possibly partial break-in/seal fixing itself a little in the first few minutes,
 20200306,20200306B,PT,,,,,,,,,,,,,,,
 20200306,20200306C,PT,,,,IO_A-P_11.3,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,"spont.break-in from >>G seal; from long-pulse measurements it looks like the cell is really rather tired; still, it seems to be firing lots of fast-events",
@@ -171,10 +202,18 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20200310,20200310F,PT,,,,,,,,,,,,,,died pretty much immediately after getting patched,
 20200310,20200310G,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_11.7,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,inflow switched to (fresh!) RubiGlu-containing ACSF on R2 start; tried different illumination intensities & different windows (see notes pictures),
 20200312,20200312A,PT,inferior_olive,IOD-u / AOC_ACO,,IO_A-P_11.8,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,cell lying on top of the slice,,very steady Vrest with little subthreshold activity at first; oscs and fast-events coming on soon; bridge balance not great; camera crashed in the middle of recordings.,
+20200312,20200312B,PT,inferior_olive,IOM-u / POC_PDO-u,,IO_A-P_11.8,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,dying from the start,
+20200312,20200312C,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_11.8,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,spont.break-in from not sure what seal; entirely passive (aside from non-linear IV behavior) and devoid of inputs; applied RubiGlu-ACSF and light anyway (see notes pictures for details),
+20200312,20200312D,PT,,,,,,,,,,,,,,not a proper patch,
+20200312,20200312E,PT,,,,,,,,,,,,,,"spont.break-in from not quite G seal, losing Vrest throughout",
+20200312,20200312F,PT,inferior_olive,IOM / POC_PDO-u,,IO_A-P_11.9,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,"slice is cut on the right, but ring left a pretty big mark on the left",,,
+20200312,20200312G,PT,,,,IO_A-P_11.9,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,"slice is cut on the right, but ring left a pretty big mark on the left",,see notes pictures for light conditions,
 20200630,20200630A,PT,inferior_olive,IOM-u / POC_PVO-u,,IO_A-P_12.1,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,there's some awful 50Hz noise in the recording; GapFree_0000 about 8.5 min. in turned light on to see if there's a response (there is); light intensity is set to 100% in all runs,807.1504
 20200630,20200630B1,RT,inferior_olive,IOM-u / POC_PVO-u,,IO_A-P_12.1,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,"light applied at 100% intensity in all cases; B1 was patched about 10min. before B2, and the recording has got that 50Hz something awful",1605.4624
 20200630,20200630B2,RT,inferior_olive,IOM-u / POC_PVO-u,,IO_A-P_12.1,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,light applied at 100% intensity in all cases,843.2447999999999
+20200630,20200630C,RT,inferior_olive,IOM-u / POC_PVO-u,,IO_A-P_12.2,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,"three different light intensity settings applied (see notes pictures); has very clear fast-events with AHPs, with AHP getting bigger for larger events and APs having massive AHP",2558.0128
 20200630,20200630D,RT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_12.3,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,has lots of fast-events with AHPs; three different light intensity settings applied (see notes pictures),1664.5008
+20200701,20200701A,PT,inferior_olive,IOPR / AOC_ACO,,IO_A-P_12.4,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,light_0000 has no light at all; light_0003 is an attempt at doing Vclamp but cell was already quite dead by then.,1059.0208
 20200701,20200701B,PT,inferior_olive,IOD / AOC_ACO,,IO_A-P_12.4,4%PFA overnight at 4degrees,streptavidin-GFP,,20201026,20201027.0,ThermoScientific PermaFluor,,,,"spont.break-in from barely a seal at all, has terrible Vrest but is getting lots of events nonethelessâ€¦ Keeping it mostly to see if my Vclamp protocol works at all. Light_0000: first two traces light was off, that's why no response; intensity=5% in all other cases.",738.2336
 20200701,20200701C,PT,,,,,,,,,,,,,,"spont.break-in from barely a seal at all, pretty much dead on break-in.",0.0
 20200701,20200701D,PT,inferior_olive,,,,,,,,,,,,,,464.904
@@ -273,6 +312,13 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20210429,20210429A1,PT,inferior_olive,,20210429A1A2_patchLoc,IO_A-P_25.6,,,,,,,,,,dead on break-in,0.0
 20210429,20210429A2,PT,inferior_olive,,20210429A1A2_patchLoc,IO_A-P_25.6,,,,,,,,,,spont.break-in from >>G seal; never seen an IO neuron this quiet. Nothing was happening. Died just before I could apply light,0.0
 20210429,20210429B,PT,inferior_olive,,20210429B_slice2_patchLoc,IO_A-P_25.7,,,,,,,,,,spont.break-in from not sure what seal.,280.0
+20210503,20210503A1,,,,20210503A1A2_patchLoc,,,,,,,,,,,"Good seal and break-in with many fast events early on. Clampex voltage read 5 mV higher than MultiClamp. No coupling reported. Bridge balance 7.3 MOhm, pipette offset 74.6 mV. No apparent response at maximum light intensity and spot size. Both cells deteriorated within about 20 minutes. The sheet mentions -500 pA pulses before fixation in PFA.",
+20210503,20210503A2,,,,20210503A1A2_patchLoc,,,,,,,,,,,"Spontaneous break-in. Cell in poor condition from the start. No coupling reported. Bridge balance 7.3 MOhm, pipette offset 76.8 mV. No apparent response at maximum light intensity and spot size. Both cells deteriorated within about 20 minutes. The sheet mentions -500 pA pulses before fixation in PFA.",
+20210506,20210506A,,,,20210506A_slice1_patchLoc,,,,,,,,,The soma may have been pulled along by the pipette during withdrawal. A piece of membrane came out of the slice.,,"Slice N1. Break-in around 16:10. No oscillations. Evoked spikes. Bridge balance 6.5 MOhm, pipette offset 72.3 mV. Light file 0 may have had no light. Files 1 and 2 used 10% and 100% intensity respectively.",
+20210511,20210511A,,,,20210511A_slice1_patchLoc,,,,,,,,,,,"Slice N1. No oscillations. Resting potential about -50 mV initially and -40 mV at the end. Bridge balance 7.8 MOhm, pipette offset 72.25 mV. Glutamate pipette manipulation during gap-free recording. Possible small fast events. Manual pressure applied for puff attempts.",
+20210511,20210511B,,,,,,,,,,,,,,,Slice N2. Break-in around 19:00. Spontaneous break-in into a cell described as dead. No spikes reported. Slice not kept.,
+20210512,20210512A1,,,,20210512A1A2_slice1_patchLoc,,,,,,,,,Possibly well labeled. Two large straight dendrites extended from the soma in opposite directions.,,"Slice N1. Break-in around 15:20. Poor cell quality. No coupling observed. Both cells responded to light. Bridge balance 7.8 MOhm, pipette offset 70.3 mV.",
+20210512,20210512A2,,,,20210512A1A2_slice1_patchLoc,,,,,,,,,,,"Slice N1. Break-in around 15:20. Poor cell quality. No coupling observed. Both cells responded to light. Bridge balance 8 MOhm, pipette offset 71.0 mV.",
 20210614,20210614A1,PT,inferior_olive,,20210614A1A2_slice1_patchLoc,,,,,,,,,"soma clearly got labeled & stayed in the slice, not much of dendrites visible",,"proper patch, until I accidentally kissed it again… No light responses recorded",
 20210614,20210614A2,PT,inferior_olive,,20210614A1A2_slice1_patchLoc,,,,,,,,,no visible labeling,,probably never actually broke in.,
 20210616,20210616A1,PT,inferior_olive,,20210616A1A2_slice2_patchLoc,,,,,,,,,,,"didn't seem to respond to light much at all (maybe yes in the beginning, but that went away real soon); see notes pictures for light intensity information",
@@ -303,6 +349,7 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20211221,20211221B2,PT,,,,,,,,,,,,,,"spont.break-in, dead/dying from the start (Vrest ~-20mV)",
 20211226,20211226A,PT,inferior_olive,IOM / POC_PVO,,20211226A_slice1_patchLoc,,,,,,,,,,"spont.break-in, not a nice recording; slice tossed (impossible to tell which labeled cell was the patched one by the time I looked in 4x)",
 20211226,20211226B,PT,,,,,,,,,,,,,,,
+20211227,20211227A,PT,inferior_olive,IOPR / AOC_ACO,,20211227A_slice1_patchLoc,,,,,,,,,,very nice seal and patch; recording went bad after ~10 min. ,
 20211227,20211227B,PT,inferior_olive,IOPR / AOC_ACO,,20211227B_slice1_patchLoc,,,,,,,,,,"QX applied; not even sure if I was broken in at all (from labeling it would seem that yes, labeled soma stayed in the slice)",0.0
 20211227,20211227C,PT,inferior_olive,IOD / AOC_ACO,,20211227C_slice1_patchLoc,,,,,,,,,,QX applied; not a proper break-in but definitely recording from inside the cell.,
 20211229,20211229A,PT,inferior_olive,,,20211229A_slice1_patchLoc,,,,,,,,,,"no response to light; intensity 100%, spot size maximal.",
@@ -336,6 +383,7 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20220331,20220331B2,PT,inferior_olive,IOPR / AOC_ACO,,20220331B1B2_sliceN2_patchLoc,,,,,,,,,,,
 20220413,20220413A1,PT,inferior_olive,,,,,,,,,,,,,,
 20220413,20220413A2,PT,inferior_olive,IOM / AOC_AMO,,20220413A2_sliceN1_patchLoc,,,,,,,,,,"recorded for just a few minutes, died while I tried to patch A1",
+20220413,20220413B2,PT,inferior_olive,IOM / AOC_AMO,,20220413B2_sliceN1_patchLoc,,,,,,,,,,not a nice patch,
 20220413,20220413C,PT,inferior_olive,IOM / AOC_AMO,,20220413C_sliceN1_patchLoc,,,,,,,,,,,
 20220413,20220413D1,PT,inferior_olive,IOM / POC_PVO-u,,20220413D1D2_sliceN2_patchLoc,,,,,,,,,,"coupled pair, perfect seal&patch",
 20220413,20220413D2,PT,inferior_olive,IOM / POC_PVO-u,,20220413D1D2_sliceN2_patchLoc,,,,,,,,,,"coupled pair, perfect seal&patch",
@@ -344,8 +392,13 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20220419,20220419A,PT,,,,,,,,,,,,,,,
 20220427,20220427A,PT,inferior_olive,IOPR / AOC_ACO,,20220427A_slice2_patchLoc,,,,,,,,,,,
 20220427,20220427B,PT,inferior_olive,IOPR / AOC_ACO,,20220427B_slice3_patchLoc,,,,,,,,,,,
+20220427,20220427C,PT,inferior_olive,IOPR / AOC_ACO,,20220427C_slice3_patchLoc,,,,,,,,,,,
 20220427,20220427D,PT,inferior_olive,IOM / POC_PVO-u,,20220427D_slice4_patchLoc,,,,,,,,,,,
 20220524,20220524A,PT,inferior_olive,IOM / POC_PVO-u,20220524A_slice1_patchLoc,,,,,,,,,,,QX applied; spontaneous break-in from not sure what seal,2996.2359999999803
+20220524,20220524B,PT,inferior_olive,IOPR / AOC_ACO,20220524B_slice2_patchLoc,,,,,,,,,,,QX applied,3812.932799999976
+20220524,20220524C,PT,inferior_olive,IOPR / AOC_ACO,20220524C_slice3_patchLoc,,,,,,,,,,,QX applied; hard-to-patch cell that was spiking all the time while forming seal,1293.8608000000022
+20220524,20220524D,RT,inferior_olive,IOPR-u / AOC_AMO-u,20220524D_slice4_patchLoc,,,,,,,,,,,QX applied; pretty dead cell though,271.7056
+20220524,20220524E,RT,inferior_olive,IOPR-u / AOC_AMO-u,20220524E_slice4_patchLoc,,,,,,,,,,,QX applied; cell very dead,
 20220525,20220525A,PT,inferior_olive,IOPR / AOC_ACO,20220525A_slice1_patchLoc,,,,,,,,,,,,
 20220525,20220525B,PT,inferior_olive,IOPR / AOC_ACO,20220525B_slice1_patchLoc,,,,,,,,,,,QX applied,4942.949600000007
 20220525,20220525C,PT,inferior_olive,IOD / AOC_ACO,20220525C_slice1_patchLoc,,,,,,,,,,,QX applied,1464.940799999998
@@ -353,9 +406,13 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20220525,20220525E,PT,inferior_olive,IOPR / AOC_ACO,20220525E_slice2_patchLoc,,,,,,,,,,,,
 20220525,20220525F,PT,inferior_olive,IOPR / AOC_ACO,20220525F_slice2_patchLoc,,,,,,,,,,,,
 20220525,20220525G,PT,inferior_olive,IOPR / AOC_ACO,20220525G_slice2_patchLoc,,,,,,,,,,,QX applied,1561.069599999992
+20220531,20220531A1,PT,inferior_olive,IOPR / AOC_ACO,20220531A1A2_slice1_patchLoc,,,,,,,,,,,,
+20220531,20220531B,PT,inferior_olive,IOPR / AOC_ACO,20220531B_slice2_patchLoc,,,,,,,,,,,,
 20220531,20220531C,PT,inferior_olive,IOPR / AOC_ACO,20220531C_slice3_patchLoc,,,,,,,,,,,"QX-free intra in the tip, otherwise filled with QX-containing intra",1977.0367999999885
 20220531,20220531D,PT,inferior_olive,,,,,,,,,,,,,,
 20220616,20220616A,PT,inferior_olive,IOPR / AOC_ACO,20220616A_slice1_patchLoc,,,,,,,,,,,,
+20220616,20220616B,PT,inferior_olive,IOPR / AOC_ACO,20220616B_slice2_patchLoc,,,,,,,,,,,,
+20220616,20220616C,PT,inferior_olive,IOM-u / AOC_AMO-u,20220616C_slice2_patchLoc,,,,,,,,,,,TTX applied,5231.073120000056
 20220616,20220616D,PT,inferior_olive,IOPR-u / AOC_AMO-u,20220616D_slice3_patchLoc,,,,,,,,,,,,
 20220616,20220616E,PT,inferior_olive,,,,,,,,,,,,,,
 20220619,20220619A,PT,inferior_olive,IOPR / AOC_ACO,20220619A_slice1_patchLoc,,,,,,,,,,,spontaneous break-in from <<G seal,
@@ -363,18 +420,22 @@ date,name,recordingbath_temp,anatomical_location,location_subdivision_details,pa
 20220619,20220619C,PT,inferior_olive,,,,,,,,,,,,,spontaneous break-in from <G seal,
 20220722,20220722A,PT,inferior_olive,,,,,,,,,,,,,very dead cell,
 20220722,20220722B,PT,inferior_olive,IOM-u / AOC_AMO-u,20220722B_slice2_patchLoc_fluorescence,,,,,,,,,,,TTX applied,4302.773600000033
+20220722,20220722C,PT,inferior_olive,IOPR / AOC_ACO,20220722C_slice3_patchLoc,,,,,,,,,,,TTX and electrical stimulation applied (see notes for intensity); stimulating electrode is on the left,7877.07424
 20220723,20220723A,PT,inferior_olive,IOPR / AOC_ACO,20220723A_slice1_patchLoc,,,,,,,,,,,,
 20220723,20220723B,PT,inferior_olive,IOPR / AOC_ACO,20220723B_slice1_patchLoc,,,,,,,,,,,,
 20220723,20220723C,PT,inferior_olive,IOPR / AOC_ACO,20220723C_slice2_patchLoc,,,,,,,,,,,,
 20220723,20220723D,PT,inferior_olive,IOPR / AOC_ACO,20220723D_slice2_patchLoc,,,,,,,,,,,electrical stimulation applied (see notes for intensity); stimulating electrode is on the left,
 20220723,20220723E,PT,inferior_olive,IOPR / AOC_ACO,20220723E_slice3_patchLoc,,,,,,,,,,,,
 20220726,20220726A,PT,inferior_olive,,20220726A_slice1_patchLoc,,,,,,,,,,,,
+20220731,20220731A,PT,inferior_olive,,,,,,,,,,,,,,
 20220801,20220801A,PT,inferior_olive,IOM / POC_PVO-u,20220801A_slice1_patchLoc_StimLoc,,,,,,,,,,,electrical stimulation applied (see notes for intensity); stimulating electrode is on the left,
 20220801,20220801B,PT,inferior_olive,IOM / POC_PVO-u,20220801B_slice1_patchLoc_StimLoc,,,,,,,,,,,electrical stimulation applied (see notes for intensity); stimulating electrode is on the left,
 20220801,20220801C,PT,inferior_olive,IOPR / AOC_ACO,20220801C_slice2_patchLoc,,,,,,,,,,,electrical stimulation applied (see notes for intensity); stimulating electrode is on the left,
 20220802,20220802A,PT,inferior_olive,IOD / AOC_ACO,20220802A_slice1_patchLoc_StimLoc,,,,,,,,,,,electrical stimulation applied (see notes for intensity); stimulating electrode is on the left,
 20220802,20220802B,PT,inferior_olive,IOPR / AOC_ACO,20220802B_slice2_patchLoc_StimLoc,,,,,,,,,,,electrical stimulation applied (see notes for intensity); stimulating electrode is on the left,
 20220802,20220802C,PT,inferior_olive,IOPR / AOC_ACO,20220802C_slice2_patchLoc_StimLoc,,,,,,,,,,,electrical stimulation applied (see notes for intensity); stimulating electrode is on the left,
+20221225,20221225A,PT,inferior_olive,IOPR / AOC_ACO,202221225A_slice1_patchLoc_stimLoc,,,,,,,,,,,,0.0
+20221225,20221225B,PT,inferior_olive,IOPR / AOC_ACO,202221225B_slice1_patchLoc_stimLoc,,,,,,,,,,,,1628.9664
 20221227,20221227A,PT,inferior_olive,IOM / AOC_AMO,20221227A_slice1_patchLoc_stimLoc,,,,,,,,,,,,1122.9536
 20221227,20221227B,PT,inferior_olive,IOPR / AOC_ACO,20221227B_slice1_patchLoc_stimLoc2,,,,,,,,,,,,4278.7248
 20221227,20221227C,PT,inferior_olive,IOPR / AOC_ACO,20221227C_slice1_patchLoc_stimLoc2,,,,,,,,,,,"patch pipette tip filled with plain intra, rest with QX-intra",1720.7991999999922
